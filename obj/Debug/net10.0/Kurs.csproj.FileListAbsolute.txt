@@ -1,0 +1,14 @@
+D:\Проекти\Kurs\bin\Debug\net10.0\Kurs.exe
+D:\Проекти\Kurs\bin\Debug\net10.0\Kurs.deps.json
+D:\Проекти\Kurs\bin\Debug\net10.0\Kurs.runtimeconfig.json
+D:\Проекти\Kurs\bin\Debug\net10.0\Kurs.dll
+D:\Проекти\Kurs\bin\Debug\net10.0\Kurs.pdb
+D:\Проекти\Kurs\obj\Debug\net10.0\Kurs.GeneratedMSBuildEditorConfig.editorconfig
+D:\Проекти\Kurs\obj\Debug\net10.0\Kurs.AssemblyInfoInputs.cache
+D:\Проекти\Kurs\obj\Debug\net10.0\Kurs.AssemblyInfo.cs
+D:\Проекти\Kurs\obj\Debug\net10.0\Kurs.csproj.CoreCompileInputs.cache
+D:\Проекти\Kurs\obj\Debug\net10.0\Kurs.dll
+D:\Проекти\Kurs\obj\Debug\net10.0\refint\Kurs.dll
+D:\Проекти\Kurs\obj\Debug\net10.0\Kurs.pdb
+D:\Проекти\Kurs\obj\Debug\net10.0\Kurs.genruntimeconfig.cache
+D:\Проекти\Kurs\obj\Debug\net10.0\ref\Kurs.dll
